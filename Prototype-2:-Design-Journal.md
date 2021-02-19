@@ -22,8 +22,17 @@ The prototype must test that question. For it then, the scope is as follows:
 
 - I think watching the cubs mutate their stats and become units of a productive society would be INTERESTING. The game's rules is simply to maximize/balance a generation of cubs living in the town's outcomes. No right or wrongs other than seeing what happens from the cubs' actions.
 - There should be some obstacle to this: the obstacle may be that if YOU train too many cubs in a certain way, then a certain thing will be sure to happen afterwards. WHAT will you do?
-- IDEA FROM STREET GAME DESIGNING: WHAT IF WE TREATED BUILDINGS AS NARRATIVE SPACES?
+
+## STREET GAME DESIGN
+- IDEA FROM STREET GAME DESIGNING: WHAT IF WE TREATED BUILDINGS AS NARRATIVE SPACES? BUILDINGS ARE THE METAPHOR
 - THEN THE MAIN GAMEPLAY MECHANIC IS TO ALTER THE CUBS' TRAINING/NARRATIVE BY CHANGING THE TRAINING BUILDINGS' SPECS.
+- THE RELATIONSHIP IS THUS: CHANGE THE BUILDING, CHANGE THE CUBS!
+- BUILDING TYPES/SPECS: SPACE FACTORS can include, number of training slots per TRAINING PROGRAM.
+
+I got this stupid idea by doodling something on photoshop. I had to draw the building itself so it made me think about the space. The cubs are contained inside: so WHY NOT change the container? Then I recalled street game design prototyping in 351. PEOPLE are going to a party. They must call each other, but they can only call once, and they must communicate to each other via the layout of the building. LET'S do abstraction on the building's architecture in-game. THE PLAYER is a what is called a TRAINING ARCHITECT. This assumes a STRUCTURALISM view point, philosophically and psychologically. The play is in the extreme. So I manipulate the layout of the building, I get a different result. How exactly? This is too high level.
+
+Low level:
+
 
 Stretch:
 - Cubs must be able to get injured or die, or become some destructive force that the player must have to put down (this is an engaging consequence).
