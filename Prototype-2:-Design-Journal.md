@@ -22,7 +22,8 @@ The prototype must test that question. For it then, the scope is as follows:
 
 - I think watching the cubs mutate their stats and become units of a productive society would be INTERESTING. The game's rules is simply to maximize/balance a generation of cubs living in the town's outcomes. No right or wrongs other than seeing what happens from the cubs' actions.
 - There should be some obstacle to this: the obstacle may be that if YOU train too many cubs in a certain way, then a certain thing will be sure to happen afterwards. WHAT will you do?
-
+- IDEA FROM STREET GAME DESIGNING: WHAT IF WE TREATED BUILDINGS AS NARRATIVE SPACES?
+- THEN THE MAIN GAMEPLAY MECHANIC IS TO ALTER THE CUBS' TRAINING/NARRATIVE BY CHANGING THE TRAINING BUILDINGS' SPECS.
 
 Stretch:
 - Cubs must be able to get injured or die, or become some destructive force that the player must have to put down (this is an engaging consequence).
