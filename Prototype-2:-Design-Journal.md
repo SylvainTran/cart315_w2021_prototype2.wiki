@@ -1,10 +1,8 @@
-# Prototype 2 was migrated on another repos that only contains it.
-
 ## Design question to test
 
 This game is ABOUT RAISING CUBS, and one's influence over different generations.
 
-The design hypothesis : Do PEOPLE CARE ABOUT THE CUBS THEY RAISE AND TRAIN, AND IF SO, DO THE MECHANICS ALLOW THEM TO EXPERIENCE THIS RELATIONSHIP SUCCESSFULLY?
+The design hypothesis : Do PEOPLE CARE ABOUT THE CUBS THEY RAISE AND TRAIN, AND IF SO, DO THE BUILDING ARCHITECT MECHANIC ALLOW THEM TO EXPERIENCE THIS RELATIONSHIP SUCCESSFULLY? ARE LAYOUTS INTUITIVE ENOUGH?
 
 The prototype must test that question. For it then, the scope is as follows: 
 - Make the cubs prominent in the game. They are randomly generated (their stats and names).
@@ -29,9 +27,19 @@ The prototype must test that question. For it then, the scope is as follows:
 - THE RELATIONSHIP IS THUS: CHANGE THE BUILDING, CHANGE THE CUBS!
 - BUILDING TYPES/SPECS: SPACE FACTORS can include, number of training slots per TRAINING PROGRAM.
 
-I got this stupid idea by doodling something on photoshop. I had to draw the building itself so it made me think about the space. The cubs are contained inside: so WHY NOT change the container? Then I recalled street game design prototyping in 351. PEOPLE are going to a party. They must call each other, but they can only call once, and they must communicate to each other via the layout of the building. LET'S do abstraction on the building's architecture in-game. THE PLAYER is a what is called a TRAINING ARCHITECT. This assumes a STRUCTURALISM view point, philosophically and psychologically. The play is in the extreme. So I manipulate the layout of the building, I get a different result. How exactly? This is too high level.
+I got this stupid idea by doodling something on photoshop. I had to draw the building itself so it made me think about the space. The cubs are contained inside: so WHY NOT change the container? Then I recalled street game design prototyping in 351. PEOPLE are going to a party. They must call each other, but they can only call once, and they must communicate to each other via the layout of the building. LET'S do abstraction on the building's architecture in-game. THE PLAYER is a what is called a TRAINING ARCHITECT. This assumes a STRUCTURALISM view point, philosophically and psychologically. But the play is in the extreme. So I manipulate the layout of the building, I get a different result. How exactly? This is too high level. The narrative space/building metaphor must MAKE sense to the player, can't be too absurd?
 
 Low level:
+
+This is the angle. There are two versions to PROTOTYPE FOR and test. Put everything in this: Is the engagement in the game IN the way the buildings' layouts are changed, OR is it MORE in seeing the consequences of doing SO? E.g., does the way it is implemented matter or is the training metaphor sufficient for the experience? (I'm still reacting against the experience of filling questionnaires. But questionnaires can be made interesting?). This is the time to merge science Research Design methods and game prototyping! Likert scales as questions? DATA!
+
+Independent variable (IV): the mechanism of altering buildings 
+Dependent variable(s) (DV): the excitement in seeing the cubs's stats CHANGE / progress / level up
+Null hypothesis: Changing the mechanism of altering buildings does not influence the DV.
+X1 > Y2 hypothesis: Changing the buildings' layout values/specs is significantly more engaging 
+
+- 1a: Players change the buildings' layout values / specs (training metaphor) by altering forms with sliders and checkpoints
+- 1b: Players change the buildings' layout values / specs by 
 
 
 Stretch:
