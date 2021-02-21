@@ -3,7 +3,7 @@ Welcome to the cart315_w2021_prototype2 wiki!
 # Prototype 2
 ## Design Question to Test:
 
-Do you feel engaged training the Cubs in the game? Do you care for their future? Does the training sim make sense to you and is it exciting to see Cubs progress?
+Do you feel engaged training the Cubs in the game? Do you care for their future? Does the training sim make sense to you and is it exciting to see Cubs progress? Does the Sponsor mechanic motivate you to make a better training program and raise the cubs' performance levels and value? Do you think the player should be more engaged in the process? Should there be something to watch the cubs more closely?
 
 ## Questions for playtesters:
 
