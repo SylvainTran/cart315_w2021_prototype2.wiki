@@ -29,3 +29,10 @@ Project officially named, Momma Cub Club. Rough starting concept defined, starte
 - Day 6
 Was playtest day today. I'll try to wrap up the canvas/input fields database and creation scripts tonight or tomorrow. Got funnier things to test after all!
 - Day 7
+I didn't do much today!
+- Day 8
+Same
+- Day 9
+I worked on the database refactoring.
+- Day 10
+I added placeholder art, game menu, the cub instanciation and the buildings base scripts
