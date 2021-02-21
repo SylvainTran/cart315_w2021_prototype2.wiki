@@ -1,6 +1,6 @@
 ## Design question to test
 
-This game is ABOUT RAISING CUBS, and one's influence over different generations.
+This game is ABOUT RAISING CUBS, and one's influence over different generations. It's about families leaving lineages and statistics/choices stacking up in an entertaining way.
 
 The design hypothesis : Do PEOPLE CARE ABOUT THE CUBS THEY RAISE AND TRAIN, AND IF SO, DO THE BUILDING ARCHITECT MECHANIC ALLOW THEM TO EXPERIENCE THIS RELATIONSHIP SUCCESSFULLY? ARE LAYOUTS INTUITIVE ENOUGH?
 
@@ -112,3 +112,15 @@ Studied up some Unity features I would need. The UI is a pain. Was the playtest 
 _18_02-2021_
 
 Had to sprint other courses.
+
+_19_02_2021_
+
+Yeah not much today either, some database scripts and refactoring. Ugh.
+
+_20_02_2021_
+
+Added placeholder art assets, bolt ui manager, and base scripts for cubs and buildings.
+
+As I mull over the game, a few paths open up. The first one is to incorporate the idea of "sponsors" into the game rules. The winning condition is that your sponsors keep funding your training program/Cub Club. They will adjust their funding depending on the performance of the CUBS during the Ring of Fire test, when they reach it. The Ring of Fire is the examination test of the cubs: their statistics, player guided talents, and player chosen acquired "experience slots" will determine performance in the Ring of Fire. Depending on performance, more budget is allocated to the player, so more upgrades and more cubs to train, higher training action tiers to try, more research funding, etc.
+
+The second interesting thing is to see cubs' generational family development. What if your cubs become the founders of some new place? But this is cool and interesting but probably out of scope. I'd go with the first one, the sponsors idea. It's like a management strategy drama game. About that: there could be "live events" in between cubs' training lives?
