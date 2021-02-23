@@ -7,8 +7,7 @@ The design hypothesis will be about asking what are players' desires with the ec
 
 ## Major build iterations
 
-Design Interests: I/O. New Unity Input. Testing with a gamepad. Not sure yet. 
-A short Fable? A game with a clearer goal than 1a/1b. Training sim game with a deceptively light theme, e.g., NOT for kids, but seems like. Thought it would be funny.
+Design Interests: Training sim game with a deceptively light theme, e.g., NOT for kids, but seems like.
 
 ## Design Diary
 _10-02-2021_
