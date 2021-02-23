@@ -3,6 +3,8 @@
 This game is ABOUT RAISING CUBS, and one's influence over different generations. It's about families leaving lineages and statistics/choices stacking up in an entertaining way.
 
 The design hypothesis : Do PEOPLE CARE ABOUT THE CUBS THEY RAISE AND TRAIN, AND IF SO, DO THE BUILDING ARCHITECT MECHANIC ALLOW THEM TO EXPERIENCE THIS RELATIONSHIP SUCCESSFULLY? ARE LAYOUTS INTUITIVE ENOUGH?
+Edit: 
+The design hypothesis will be about asking what are players' desires with the economy of the game. Is this worth turning into a factory simulation kind of game?
 
 The prototype must test that question. For it then, the scope is as follows: 
 - Make the cubs prominent in the game. They are randomly generated (their stats and names).
