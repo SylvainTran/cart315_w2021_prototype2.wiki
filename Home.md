@@ -36,3 +36,7 @@ Same
 I worked on the database refactoring.
 - Day 10
 I added placeholder art, game menu, the cub instanciation and the buildings base scripts
+- Day 11
+I started working on the training centre part of the game.
+- Day 12
+Today is the last day. I added a lot of stuff around the core game loop.
