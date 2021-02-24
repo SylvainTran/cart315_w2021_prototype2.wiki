@@ -1,8 +1,10 @@
 Welcome to the cart315_w2021_prototype2 wiki!
 
 # Prototype 2
+
 ## Questions for playtesters:
 
+0. What is your opinion on the atmosphere (music, art style)? 
 1. What do you think about having to interact/click different buildings in order to do things in-game?
 2. Should the buildings' actions be more engaging?
 3. Do you envision these buildings' options to have a UI graphical menu that detail the different actions that exist for them?
