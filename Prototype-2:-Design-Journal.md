@@ -77,4 +77,8 @@ _23-02-2021_
 
 As I put more and more effort into the cub placement interactivity in the training centre, I realized that a lot of rewarding moments can emerge when cubs are grabbed with FX and sound, simply. A simple rotation around the Y axis too makes grabbing cubs look rewarding. The point is, all these actions could have gone through the menu UIs, but I despise the UI in Unity, so I tried to make it more interactive without it. I also failed at putting up Bolt UI stuff into the game -- integrating Bolt would require at least another week of experimentation, time that I do not have. Anyways, now it seems the game could become an animal processing factory kind of game, where the player drags animals and interactively micro-manages parts of the processing production of animal produce. Meats, milk, cheese, etc. It seems this direction is funnier and more realistic against the deadline tomorrow, too, but I think I found the "rewarding" aspect of the game after putting more effort on the grab cub mechanic with the mouse. It's bottom-up.
 
-The design hypothesis will be about asking what are players' desires with the economy of the game. Is this worth turning into a factory simulation kind of game?
+## Design hypothesis/question
+
+1- The design hypothesis will be about asking what are players' desires with the economy of the game. Is this worth turning into a factory simulation kind of game? 
+
+2- Does the idea of changing the buildings to change the cubs inside of them worth pursuing?
