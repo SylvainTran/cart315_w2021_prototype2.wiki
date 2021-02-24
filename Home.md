@@ -35,7 +35,7 @@ Considering that other features are incomplete :
 11. Do you see an accessible and playful management game emerging from this prototype, and do you feel it would be interesting to progress further in the game given the current game loop (see point #3 in the Tutorial in main menu or above)? Finally, if I added the Slaughter House feature, would you continue playing the game? Thanks for playing!
 
 ## Build Status
-- Prototype 2: Building 1a
+- Prototype 2: Freezed. Moved on to Prototype 3.
 
 ## Change Log History
 - v0.1 - Later
@@ -67,3 +67,5 @@ I added placeholder art, game menu, the cub instanciation and the buildings base
 I started working on the training centre part of the game.
 - Day 12
 Today is the last day. I added a lot of stuff around the core game loop.
+- Day 13
+Design, code and art freeze. Moved on to Prototype 3.
