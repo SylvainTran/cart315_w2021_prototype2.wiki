@@ -2,16 +2,17 @@ Welcome to the cart315_w2021_prototype2 wiki!
 
 # Prototype 2
 ## Design Question to Test:
-1- What do you think about having to interact/click different buildings in order to do things in-game?
-2- Should the buildings' actions be more engaging?
-3- Do you envision these buildings' options to have a UI graphical menu that detail the different actions that exist for them?
-4- How would you feel if the buildings' hypothetical UI were the only way to execute actions, as opposed to how it is now?
-5- What are the gameplay features that you wish you could have given the current state of the prototype?
-6- What kinds of in-game events would you want to see naturally occur in the calendar?
-7- What is your opinion on the role of the player in the naturally occurring economy cycle in-game? Should the player initiate his own trading and purchase of economical goods more, or should they occur independently of the player?
-8- Do you enjoy grabbing the cubs and dropping them? Are the FX interesting for that purpose, make you feel the action is rewarding?
-9- Would you want to see more gameplay related to cub grabbing and dropping, in the context of the different buildings' allowed gameplay actions?
-10- Do you see a management game emerging from this prototype, and do you feel it would be interesting to progress further in the game given the current game loop?
+
+1. What do you think about having to interact/click different buildings in order to do things in-game?
+2. Should the buildings' actions be more engaging?
+3. Do you envision these buildings' options to have a UI graphical menu that detail the different actions that exist for them?
+4. How would you feel if the buildings' hypothetical UI were the only way to execute actions, as opposed to how it is now?
+5. What are the gameplay features that you wish you could have given the current state of the prototype?
+6. What kinds of in-game events would you want to see naturally occur in the calendar?
+7. What is your opinion on the role of the player in the naturally occurring economy cycle in-game? Should the player initiate his own trading and purchase of economical goods more, or should they occur independently of the player?
+8. Do you enjoy grabbing the cubs and dropping them? Are the FX interesting for that purpose, make you feel the action is rewarding?
+9. Would you want to see more gameplay related to cub grabbing and dropping, in the context of the different buildings' allowed gameplay actions?
+10. Do you see a management game emerging from this prototype, and do you feel it would be interesting to progress further in the game given the current game loop?
 
 ## Questions for playtesters:
 
