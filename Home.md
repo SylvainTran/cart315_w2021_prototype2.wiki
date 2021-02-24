@@ -12,7 +12,7 @@ Welcome to the cart315_w2021_prototype2 wiki!
 7. What is your opinion on the role of the player in the naturally occurring economy cycle in-game? Should the player initiate his own trading and purchase of economical goods more, or should they occur independently of the player?
 8. Do you enjoy grabbing the cubs and dropping them? Are the FX interesting for that purpose, make you feel the action is rewarding?
 9. Would you want to see more gameplay related to cub grabbing and dropping, in the context of the different buildings' allowed gameplay actions?
-10. Do you see a management game emerging from this prototype, and do you feel it would be interesting to progress further in the game given the current game loop?
+10. Do you see a management game emerging from this prototype, and do you feel it would be interesting to progress further in the game given the current game loop? Lastly, what do you think of the idea that some cubs could cause drama to other cubs? E.g., a wolf cub wants to eat the sheep cub, and it's up to you to manage that sort of event.
 
 ## Build Status
 - Prototype 2: Building 1a
