@@ -82,3 +82,5 @@ As I put more and more effort into the cub placement interactivity in the traini
 1- The design hypothesis will be about asking what are players' desires with the economy of the game. Is this worth turning into a factory simulation kind of game? 
 
 2- Does the idea of changing the buildings to change the cubs inside of them worth pursuing?
+
+3- The players will be most interested in growing the cubs' stats, even at a basic level.
