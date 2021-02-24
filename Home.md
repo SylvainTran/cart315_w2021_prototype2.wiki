@@ -4,17 +4,35 @@ Welcome to the cart315_w2021_prototype2 wiki!
 
 ## Questions for playtesters:
 
+Advertisement: For now, you can only interact with the Training Centre and the Cub Buyers buildings, and while you can sell cubs, you can't currently buy more so there is no way to sustain the game yet. The clock works but there aren't in-game events yet.
+
+Tutorial (Also shown in the MainMenu scene):
+
+1. Train cubs at the Training Centre by dragging them in the train pen.
+
+2. Sell them at the Cub Buyers.
+
+
+3. [Future Update] Buy cubs at the Program Management Building. Make minced meat or other goods from cubs at the Slaughter House, or train them further to add to their value. Different training programs yield different value results. At the end of each month, SPONSORS will grade your training programs. Evaluation is based on cubs' level of performance. 
+
+4. Repeat 1-3. (Point 3 is not implemented yet).
+
+5. [Lose conditions] Infrastructure, cubs and programs cost money. Game is lost if money <= 0. [Future Update] Game is lost if all sponsors declare 0 confidence in your business. The only win condition is to buy all the upgrades that the game would offer as you progress.
+
+Considering that other features are incomplete : 
+
 0. What is your opinion on the atmosphere (music, art style), theme and direction of the gameplay (from what you've deduced so far)? 
 1. What do you think about having to interact/click different buildings in order to do things in-game?
-2. Should the buildings' actions be more engaging?
-3. Do you envision these buildings' options to have a UI graphical menu that detail the different actions that exist for them?
+2. Should the gameplay around training the cubs be more engaging at the training centre?
+3. Do you envision these buildings' options to have a UI graphical menu that detail the different actions that exist for them or mini-games like at the Training Centre's?
 4. How would you feel if the buildings' hypothetical UI were the only way to execute actions, as opposed to how it is now?
-5. What are the gameplay features that you wish you could have given the current state of the prototype?
-6. What kinds of in-game events would you want to see naturally occur in the calendar?
+5. What are the gameplay features that you wish you could try the most given the current state of the prototype?
+6. What kinds of in-game events would you want to see naturally occur in the in-game calendar?
 7. What is your opinion on the role of the player in the naturally occurring economy cycle in-game? Should the player initiate his own trading and purchase of economical goods more, or should they occur independently of the player?
-8. Do you enjoy grabbing the cubs and dropping them? Are the FX interesting for that purpose, make you feel the action is rewarding?
+8. Do you enjoy grabbing the cubs and dropping them? Are the FX interesting for that purpose--do they make you feel that a trivial action can be rewarding?
 9. Would you want to see more gameplay related to cub grabbing and dropping, in the context of the different buildings' allowed gameplay actions?
-10. Do you see a management game emerging from this prototype, and do you feel it would be interesting to progress further in the game given the current game loop? Lastly, what do you think of the idea that some cubs could cause drama to other cubs? E.g., a wolf cub wants to eat the sheep cub, and it's up to you to manage that sort of event. Or the idea to add staff that would manage your operations?
+10. Would you play this on MOBILE (e.g., your smartphone)?
+11. Do you see an accessible and playful management game emerging from this prototype, and do you feel it would be interesting to progress further in the game given the current game loop (see point #3 in the Tutorial in main menu or above)? Finally, if I added the Slaughter House feature, would you continue playing the game? Thanks for playing!
 
 ## Build Status
 - Prototype 2: Building 1a
