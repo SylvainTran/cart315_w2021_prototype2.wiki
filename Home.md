@@ -12,7 +12,6 @@ Tutorial (Also shown in the MainMenu scene):
 
 2. Sell them at the Cub Buyers.
 
-
 3. [Future Update] Buy cubs at the Program Management Building. Make minced meat or other goods from cubs at the Slaughter House, or train them further to add to their value. Different training programs yield different value results. At the end of each month, SPONSORS will grade your training programs. Evaluation is based on cubs' level of performance. 
 
 4. Repeat 1-3. (Point 3 is not implemented yet).
@@ -25,7 +24,7 @@ Considering that other features are incomplete :
 1. What do you think about having to interact/click different buildings in order to do things in-game?
 2. Should the gameplay around training the cubs be more engaging at the training centre?
 3. Do you envision these buildings' options to have a UI graphical menu that detail the different actions that exist for them or mini-games like at the Training Centre's?
-4. How would you feel if the buildings' hypothetical UI were the only way to execute actions, as opposed to how it is now?
+4. How would you feel if the buildings' hypothetical UI were the only way to execute actions, as opposed to how it is now? Comment on the UI that you would feel is most intuitive in this game.
 5. What are the gameplay features that you wish you could try the most given the current state of the prototype?
 6. What kinds of in-game events would you want to see naturally occur in the in-game calendar?
 7. What is your opinion on the role of the player in the naturally occurring economy cycle in-game? Should the player initiate his own trading and purchase of economical goods more, or should they occur independently of the player?
