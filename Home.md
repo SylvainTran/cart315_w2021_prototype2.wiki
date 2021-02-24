@@ -20,7 +20,7 @@ Tutorial (Also shown in the MainMenu scene):
 
 Considering that other features are incomplete : 
 
-0. What is your opinion on the atmosphere (music, art style), theme and direction of the gameplay (from what you've deduced so far)? 
+0. What is your opinion on the choice of the player's POV, atmosphere (music, art style), theme and direction of the gameplay (from what you've deduced so far)? 
 1. What do you think about having to interact/click different buildings in order to do things in-game?
 2. Should the gameplay around training the cubs be more engaging at the training centre?
 3. Do you envision these buildings' options to have a UI graphical menu that detail the different actions that exist for them or mini-games like at the Training Centre's?
