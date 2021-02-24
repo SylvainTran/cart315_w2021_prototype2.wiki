@@ -1,7 +1,7 @@
 Welcome to the cart315_w2021_prototype2 wiki!
 
 # Prototype 2
-## Design Question to Test:
+## Questions for playtesters:
 
 1. What do you think about having to interact/click different buildings in order to do things in-game?
 2. Should the buildings' actions be more engaging?
@@ -13,8 +13,6 @@ Welcome to the cart315_w2021_prototype2 wiki!
 8. Do you enjoy grabbing the cubs and dropping them? Are the FX interesting for that purpose, make you feel the action is rewarding?
 9. Would you want to see more gameplay related to cub grabbing and dropping, in the context of the different buildings' allowed gameplay actions?
 10. Do you see a management game emerging from this prototype, and do you feel it would be interesting to progress further in the game given the current game loop?
-
-## Questions for playtesters:
 
 ## Build Status
 - Prototype 2: Building 1a
