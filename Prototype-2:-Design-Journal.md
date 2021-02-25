@@ -1,6 +1,7 @@
 ## Design question to test
 
-This game is ABOUT RAISING CUBS, and one's influence over different generations. It's about families leaving lineages and statistics/choices stacking up in an entertaining way. Edit: It's about managing property and produce values in an economy.
+This game is a talent and produce management simulator with an accessible theme. It was mobile-oriented. It's about RAISING CUBS, and one's influence over different generations. It's about families leaving lineages and statistics/choices stacking up in an entertaining way.
+
 ***
 
 The design hypothesis will be about asking what are players' desires with the economy of the game. Is this worth turning into a factory simulation kind of game?
