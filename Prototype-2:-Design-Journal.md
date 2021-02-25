@@ -83,14 +83,24 @@ _23-02-2021_
 
 As I put more and more effort into the cub placement interactivity in the training centre, I realized that a lot of rewarding moments can emerge when cubs are grabbed with FX and sound, simply. A simple rotation around the Y axis too makes grabbing cubs look rewarding. The point is, all these actions could have gone through the menu UIs, but I despise the UI in Unity, so I tried to make it more interactive without it. I also failed at putting up Bolt UI stuff into the game -- integrating Bolt would require at least another week of experimentation, time that I do not have. Anyways, now it seems the game could become an animal processing factory kind of game, where the player drags animals and interactively micro-manages parts of the processing production of animal produce. Meats, milk, cheese, etc. It seems this direction is more engaging for the player and more realistic against the deadline tomorrow, too, but I think I found the "rewarding" aspect of the game after putting more effort on the grab cub mechanic with the mouse. It's bottom-up.
 
-## Design hypothesis/question
+## Design hypothesis/question, and a priori conclusions
 
-1- The design hypothesis will be about asking what are players' desires with the economy of the game. Is this worth turning into a factory simulation kind of game? 
+This game is a talent and produce management simulator with an accessible theme. It was mobile-oriented. It's about RAISING CUBS, and one's influence over different generations. It's about families leaving lineages and statistics/choices stacking up in an entertaining way.
 
-2- Does the idea of changing the buildings to change the cubs inside of them worth pursuing?
+***
 
-3- The players will be most interested in growing the cubs' stats, even at a basic level.
+Keeping the game's definition in mind, the design question is, 
 
-4- Interacting through a POV clicker game is relaxing enough to focus on mini-games and management. This is to test.
+1- What are players' desires with the economy of the game? 
 
-5- A UI-based game hybrid is OK for this kind of management game. This is to test.
+2- Is this worth turning into a factory simulation kind of game, or do people lack interest/connection in the management of the characters? 
+
+The hypothesis is that people will pay more attention to the game mechanic of grabbing and lifting cubs, and will wonder how to deal with the statistics of the characters. They will also wonder what the objectives are and where the challenges and obstacles are.
+
+3- Does the idea of changing the buildings to change the cubs inside of them worth pursuing?
+
+4- The players will be most interested in growing the cubs' stats, even at a basic level.
+
+5- Interacting through a POV clicker game is relaxing enough to focus on mini-games and management. This is to test.
+
+6- A UI-based game hybrid is OK for this kind of management game. This is to test.
