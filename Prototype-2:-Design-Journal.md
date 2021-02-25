@@ -84,3 +84,7 @@ As I put more and more effort into the cub placement interactivity in the traini
 2- Does the idea of changing the buildings to change the cubs inside of them worth pursuing?
 
 3- The players will be most interested in growing the cubs' stats, even at a basic level.
+
+4- Interacting through a POV clicker game is relaxing enough to focus on mini-games and management. This is to test.
+
+5- A UI-based game hybrid is OK for this kind of management game. This is to test.
