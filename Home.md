@@ -1,6 +1,7 @@
 Welcome to the cart315_w2021_prototype2 wiki!
 
 # Prototype 2
+The interest in this project was to create a hypercasual lighthearted themed game. Accessibility and management was the main interest. The game was thought to be oriented for mobile devices.
 
 ## Questions for playtesters:
 
