@@ -8,7 +8,7 @@ Advertisement: For now, you can only interact with the Training Centre and the C
 
 Tutorial (Also shown in the MainMenu scene):
 
-1. Train cubs at the Training Centre by dragging them in the train pen.
+1. Train cubs at the Training Centre by dragging them in the train pen. [More engaging mini-games will be implemented later?]
 
 2. Sell them at the Cub Buyers.
 
@@ -22,7 +22,8 @@ Considering that other features are incomplete :
 
 0. What is your opinion on the choice of the player's POV, atmosphere (music, art style), theme and direction of the gameplay (from what you've deduced so far)? 
 1. What do you think about having to interact/click different buildings in order to do things in-game?
-2. Should the gameplay around training the cubs be more engaging at the training centre?
+2. Should the gameplay around training the cubs be more engaging at the training centre? [Imagine that cubs' stats mattered in 
+ a future update] Would the statistics UI information at the bottom (when clicking on a cub) useful in that case and is it presented clearly?
 3. Do you envision these buildings' options to have a UI graphical menu that detail the different actions that exist for them or mini-games like at the Training Centre's?
 4. How would you feel if the buildings' hypothetical UI were the only way to execute actions, as opposed to how it is now? Comment on the UI that you would feel is most intuitive in this game.
 5. What are the gameplay features that you wish you could try the most given the current state of the prototype?
