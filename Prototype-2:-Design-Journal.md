@@ -4,7 +4,12 @@ This game is a talent and produce management simulator with an accessible theme.
 
 ***
 
-The design hypothesis will be about asking what are players' desires with the economy of the game. Is this worth turning into a factory simulation kind of game?
+Keeping the game's definition in mind, the design question is, what are players' desires with the economy of the game? Is this worth turning into a factory simulation kind of game, or do people lack interest/connection in the management of the characters? 
+The hypothesis is that people will pay more attention to the game mechanic of grabbing and lifting cubs, and will wonder how to deal with the statistics of the characters. They will also wonder what the objectives are and where the challenges and obstacles are.
+
+## Challenges and obstacles
+
+They aren't in the prototype.
 
 ## Major build iterations
 
