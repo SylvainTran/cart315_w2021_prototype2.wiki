@@ -89,7 +89,7 @@ This game is a talent and produce management simulator with an accessible theme.
 
 ***
 
-Keeping the game's definition in mind, the design question is, 
+Keeping the game's definition in mind, the design questions are, 
 
 1- What are players' desires with the economy of the game? 
 
