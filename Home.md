@@ -1,25 +1,9 @@
 Welcome to the cart315_w2021_prototype2 wiki!
 
 # Prototype 2
-The interest in this project was to create a hypercasual lighthearted themed game. Accessibility, and mobile-oriented gameplay were a focus. This is a "overview" and technical prototype, not a level design prototype. The arching game genre is the management simulator.
+The interest in this project was to create a casual lighthearted themed game. Accessibility, and mobile-oriented gameplay were a focus. This is a "overview" and technical prototype, not a level design prototype. The arching game genre is the management simulator.
 
 ## Questions for playtesters:
-
-Advertisement: For now, you can only interact with the Training Centre and the Cub Buyers buildings, and while you can sell cubs, you can't currently buy more so there is no way to sustain the game yet. The clock works but there aren't in-game events yet.
-
-Tutorial (Also shown in the MainMenu scene):
-
-1. Train cubs at the Training Centre by dragging them in the train pen. [More engaging mini-games will be implemented later?]
-
-2. Sell them at the Cub Buyers.
-
-3. [Future Update] Buy cubs at the Program Management Building. Make minced meat or other goods from cubs at the Slaughter House, or train them further to add to their value. Different training programs yield different value results. At the end of each month, SPONSORS will grade your training programs. Evaluation is based on cubs' level of performance. 
-
-4. Repeat 1-3. (Point 3 is not implemented yet).
-
-5. [Lose conditions] Infrastructure, cubs and programs cost money. Game is lost if money <= 0. [Future Update] Game is lost if all sponsors declare 0 confidence in your business. The only win condition is to buy all the upgrades that the game would offer as you progress.
-
-Considering that other features are incomplete : 
 
 0. What is your opinion on the choice of the player's POV, atmosphere (music, art style), theme and direction of the gameplay (from what you've deduced so far)? 
 1. What do you think about having to interact/click different buildings in order to do things in-game?
