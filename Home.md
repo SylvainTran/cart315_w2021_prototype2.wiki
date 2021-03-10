@@ -1,4 +1,13 @@
 Welcome to the cart315_w2021_prototype2 wiki!
+# Reflections 
+
+# Playtesting notes
+
+So far it looks like the game was OK received. There were comments about the tutorial text on the main menu being out of place stylistically and tactically. I agree. It was a lazy but surefire way of getting the tutorial across.
+
+It seems the most important thing is to make the Slaughterhouse a reality. People so far were curious about it and didn't see a problem with it (it's true that I never said it was a game for children, but after this it definitely won't).
+
+There are also things to implement to really make it worth. The program management and client buy features just weren't worked on enough in the prototype.
 
 # Prototype 2
 The interest in this project was to create a casual lighthearted themed game. Accessibility, and mobile-oriented gameplay were a focus. This is a "overview" and technical prototype, not a level design prototype. The arching game genre is the management simulator.
