@@ -1,6 +1,17 @@
 Welcome to the cart315_w2021_prototype2 wiki!
 # Reflections 
 
+From Avery's live playtest:
+Avery's main comments were around the complexity of the gameplay. In her words, there are "many steps": I have to train the cubs, sell them, buy more... This isn't really a design problem because that's what the game is really (there are many games that are more complex obviously!). It may just be that the type of game this presents itself as (lighthearted casual mobile etc.) does not come across as complex hence the reaction. Or, I did not present the information in a clear manner. I think it's a bit as both. In truth I did have a lot of trouble understanding myself what I was trying to do. Presenting the statistics on each cub is certainly interesting to me but for the player, they are trying to understand what they need to do to play CORRECTLY.
+
+Since there are no feedbacks on how to play correctly as Amanda pointed out, this is especially hard. 
+
+Other playtesters in the issues commented on being interested in the slaughterhouse. I'm definitely going to put time in that feature as it seems to be more intriguing than the training centre (whether because it's not implemented yet or because of how odd it seems to be in comparison with current features).
+
+Mainly, if I picked this game, it should be clear to the player at all stages how they should play the game. The central game loop should be strong. Also, I need to fix that UI scale as it appeared differently on Avery's computer and on mine (I see all the UI, but she didn't).
+
+It seems the art and music were well received for the kind of game this is.
+
 # Playtesting notes
 
 So far it looks like the game was OK received. There were comments about the tutorial text on the main menu being out of place stylistically and tactically. I agree. It was a lazy but surefire way of getting the tutorial across.
