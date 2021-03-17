@@ -12,7 +12,7 @@ Other playtesters in the issues commented on being interested in the slaughterho
 
 Mainly, if I picked this game, it should be clear to the player at all stages how they should play the game. The central game loop should be strong. Also, I need to fix that UI scale as it appeared differently on Avery's computer and on mine (I see all the UI, but she didn't).
 
-It seems the art and music were well received for the kind of game this is.
+It seems the art and music were well received for the kind of game this is. The answer to the questions raised about the graphical UI on each building seem to point out that I don't really need them, as the camera zoom was a relatively good idea. It was pointed out that each building could have a sequence of mini-actions basically, an idea I agree with.
 
 # Playtesting notes
 
