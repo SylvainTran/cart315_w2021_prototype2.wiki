@@ -6,7 +6,7 @@ Avery's main comments were around the complexity of the gameplay. In her words, 
 
 The main point is, the more actions or complexity in each actions, the more demand for clarity on the player's part. This scales correspondingly 1-1.
 
-Since there are no feedbacks on how to play correctly as Amanda pointed out, this is especially hard. As Martin pointed out too, there aren't currently any challenges or obstacles to making the training centre relevant so this is also an important point in making the mini-game of training cubs stimulating and relevant.
+Since there are no feedbacks on how to play correctly as Amanda pointed out, this is especially hard. As Martin pointed out too, there aren't currently any challenges or obstacles to making the training centre relevant so this is also an important point in making the mini-game of training cubs stimulating and relevant. Fred correctly pointed out that not every player will be interested in the economy side of games--so it's important to balance that aspect out. The target audience though are people who like to manage a little economy so I think they wouldn't mind too much, if it was done properly.
 
 Other playtesters in the issues commented on being interested in the slaughterhouse. I'm definitely going to put time in that feature as it seems to be more intriguing than the training centre (whether because it's not implemented yet or because of how odd it seems to be in comparison with current features).
 
