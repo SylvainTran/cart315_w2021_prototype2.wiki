@@ -2,9 +2,11 @@ Welcome to the cart315_w2021_prototype2 wiki!
 # Reflections 
 
 From Avery's live playtest:
-Avery's main comments were around the complexity of the gameplay. In her words, there are "many steps": I have to train the cubs, sell them, buy more... This isn't really a design problem because that's what the game is really (there are many games that are more complex obviously!). It may just be that the type of game this presents itself as (lighthearted casual mobile etc.) does not come across as complex hence the reaction. Or, I did not present the information in a clear manner. I think it's a bit as both. In truth I did have a lot of trouble understanding myself what I was trying to do. Presenting the statistics on each cub is certainly interesting to me but for the player, they are trying to understand what they need to do to play CORRECTLY.
+Avery's main comments were around the complexity of the gameplay. In her words, there are "many steps": I have to train the cubs, sell them, buy more... After analysis, this seems to be a lack clarity in the tutorial and game sequence. I think it isn't really a fundamental game design problem because many steps are what the game is really about in managing a business! Obviously if this is a simulator of a cub farm business, it would require many actions too in real life. (There are many games that are more complex). It may just be that the type of game this presents itself as (lighthearted casual mobile etc.) does not come across as complex hence the reaction. Or, I did not present the information in a clear manner. I think it's a bit as both. In truth I did have a lot of trouble understanding myself what I was trying to do. Presenting the statistics on each cub is certainly interesting to me but for the player, they are trying to understand what they need to do to play CORRECTLY. 
 
-Since there are no feedbacks on how to play correctly as Amanda pointed out, this is especially hard. 
+The main point is, the more actions or complexity in each actions, the more demand for clarity on the player's part. This scales correspondingly 1-1.
+
+Since there are no feedbacks on how to play correctly as Amanda pointed out, this is especially hard. As Martin pointed out too, there aren't currently any challenges or obstacles to making the training centre relevant so this is also an important point in making the mini-game of training cubs stimulating and relevant.
 
 Other playtesters in the issues commented on being interested in the slaughterhouse. I'm definitely going to put time in that feature as it seems to be more intriguing than the training centre (whether because it's not implemented yet or because of how odd it seems to be in comparison with current features).
 
