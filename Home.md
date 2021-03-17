@@ -22,6 +22,8 @@ It seems the most important thing is to make the Slaughterhouse a reality. Peopl
 
 There are also things to implement to really make it worth. The program management and client buy features just weren't worked on enough in the prototype.
 
+Avery mentioned that the cubs looked funny and that it was cool. She also mentioned that the game had many "steps" and was complex in that regard. Jay also interjected that it was necessary to make it clearer.
+
 # Prototype 2
 The interest in this project was to create a casual lighthearted themed game. Accessibility, and mobile-oriented gameplay were a focus. This is a "overview" and technical prototype, not a level design prototype. The arching game genre is the management simulator.
 
