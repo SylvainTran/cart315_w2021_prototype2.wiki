@@ -1,5 +1,19 @@
-Welcome to the cart315_w2021_prototype2 wiki!
-# Reflections 
+# Iteration 1 Design Journal
+
+I've decided to address the issues of clarity raised in playtesters' feedback.
+
+I mainly added tutorials for step-by-step instructions and revised it for clarity.
+
+The player now starts at a logical point in the game: where they have to first buy a cub to see what it is they're playing with mainly.
+
+The player starts with a single cub as suggested in the feedbacks. Then I walk the player step-by-step.
+
+I've attempted to make the mini-game at the training centre clearer and refine its workings.
+
+The next iteration would be to add the slaughterhouse and make the overall game more playable from end to finish.
+
+
+# First Prototype Playtest Reflections 
 
 From Avery's live playtest:
 Avery's main comments were around the complexity of the gameplay. In her words, there are "many steps": I have to train the cubs, sell them, buy more... After analysis, this seems to be a lack clarity in the tutorial and game sequence. I think it isn't really a fundamental game design problem because many steps are what the game is really about in managing a business! Obviously if this is a simulator of a cub farm business, it would require many actions too in real life. (There are many games that are more complex). It may just be that the type of game this presents itself as (lighthearted casual mobile etc.) does not come across as complex hence the reaction. Or, I did not present the information in a clear manner. I think it's a bit as both. In truth I did have a lot of trouble understanding myself what I was trying to do. Presenting the statistics on each cub is certainly interesting to me but for the player, they are trying to understand what they need to do to play CORRECTLY. 
