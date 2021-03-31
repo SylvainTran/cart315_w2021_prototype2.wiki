@@ -104,3 +104,7 @@ The hypothesis is that people will pay more attention to the game mechanic of gr
 5- Interacting through a POV clicker game is relaxing enough to focus on mini-games and management. This is to test.
 
 6- A UI-based game hybrid is OK for this kind of management game. This is to test.
+
+30-02-2021
+
+I mainly started adding step by step instructions with a friendly-looking NPC.
