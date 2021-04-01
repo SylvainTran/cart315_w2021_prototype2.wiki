@@ -96,3 +96,13 @@ I started working on the training centre part of the game.
 Today is the last day. I added a lot of stuff around the core game loop.
 - Day 13
 Design, code and art freeze. Moved on to Prototype 3.
+
+Iteration 1 :
+
+👍🏼 
+
+Final Iteration Timeline:
+
+_Thurs, April 1st, 2021_
+
+Wrote my post-iteration stuff. I want to tackle the main game loop stuff concerning the CLI
