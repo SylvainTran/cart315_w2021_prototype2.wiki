@@ -4,8 +4,7 @@ I've decided to address the issues of clarity raised in playtesters' feedback.
 I mainly added tutorials for step-by-step instructions and revised it for clarity.
 The player now starts at a logical point in the game: where they have to first buy a cub to see what it is they're playing with mainly.
 The player starts with a single cub as suggested in the feedbacks. Then I walk the player step-by-step.
-I've attempted to make the mini-game at the training centre clearer and refine its workings.
-The next iteration would be to add the slaughterhouse and make the overall game more playable from end to finish.
+I've attempted to make the mini-game at the training centre clearer and refine its workings. Edit: The last concern ended up changing a lot of the design itself, as I felt that dragging cubs around wasn't the right direction. I think I would relay the satisfaction of dragging things to a more minor part of the game.
 
 # Iteration 1 details
 
@@ -15,7 +14,7 @@ What I got out of this last iteration was simply that I wanted to make mini-game
 
 The second main interest was to make some kind of educative 'coding' game out of it. An accessible, playful educative game that would have what I find satisfying in it: writing high level commands/scripts. The idea came from attending a Python workshop where I was impressed by the host showing us an extremely high level of doing things in ML : "train(...args)". That was almost it. That would almost do everything. Geez! It left an impression in my soul. Now hopefully I can do something that I can be happy with within the next two weeks : otherwise I don't feel so bad in pursuing the project further (I know this is code for I'll never do it, but I just like these elements personally).
 
-My iterative questions are in the issues, and they are mostly about how people felt about the tutorials and cli. Basically a lot of these changes are directly from the playtesting : people felt it was complicated and hard to understand so I made step by step instructions, with a customized way of pointing out the details that are important at every step (e.g., making a text label appear at the same time as an instruction from the Tutorial Girl that would make use of that was labelled by it, or making a building only clickable when the tutorial instruction says 'Click on the Training Centre now'.). To do that I started working on a customized conversation action system that would just have the stuffs I need (it parses what kind of instruction I want to give it. Other frameworks were too complicated to do what I needed only) on top of the CLI stuff.
+My iterative questions are in the issues, and they are mostly about how people felt about the tutorials and cli. Basically a lot of these changes are directly from the playtesting : people felt it was complicated and hard to understand so I made step by step instructions, with a customized way of pointing out the details that are important at every step (e.g., making a text label appear at the same time as an instruction from the Tutorial Girl that would make use of that was labelled by it, or making a building only clickable when the tutorial instruction says 'Click on the Training Centre now'.). To do that I started working on a customized conversation action system that would just have the stuffs I need (it parses what kind of instruction I want to give it. Other frameworks were too complicated to do what I needed only) on top of the CLI stuff. But now, it's all about making it to the finish line with a completed project.
 
 # First Prototype Playtest Reflections 
 
