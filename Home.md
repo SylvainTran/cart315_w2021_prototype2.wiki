@@ -161,3 +161,7 @@ Final Iteration Timeline:
 _Thurs, April 1st, 2021_
 
 Wrote my post-iteration stuff. I want to tackle the main game loop stuff concerning the CLI
+
+_Wed, Apr 7th, 2021_
+
+I reported playtesters feedback and my own reflections. Starting the final iteration either tonight or tomorrow.
