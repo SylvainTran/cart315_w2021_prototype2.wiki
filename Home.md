@@ -1,5 +1,26 @@
 Prototype 2: Momma Cub!
 
+This is a management and training simulator with a virtual economy, that also tries to make playfulness out of programming concepts to get things done.
+
+# Main points to redress from the previous playtest.
+
+### Clarity
+
+This was a main point raised -- it wasn't certain how cubs were trained at the Training Center. It was also mentioned that there were many steps and it was complex to the live tester. Step=by=step instructions and clear indicators are a priority.
+
+### Training Process
+
+The goals of the training process were not clear. Why do we have to drag cubs from one pen to the other? What do we gain from it? What do we lose?
+It was also mentioned that feedbacks were not entirely distinguishable from dropping cubs to when they are trained (feedback for training occurring).
+
+### Art
+
+It was mentioned that the art could be more consistent between the main menu and the game.
+
+### Lack of challenges, rewards
+
+There is no clear game loop for cub training right now. It just happens automatically. (It's not a clicker game though). Adding clear obstacles to make it challenging and rewards for doing an activity in-game is a needed set of features.
+
 # Issues playtesters
 
 Tutorial feedback:
@@ -26,10 +47,6 @@ I did not get a lot of time out of the playtesting session or a lot of playteste
 However, I feel good that I wrote my conversation system and my command line system to a point where it works as I intended but not completely reliably (which is normal for the time I had). I will recuperate these systems and make tools for future projects and iterations, and I got a lot of programming experience which was one of my main goals with this project.
 
 In terms of addressing feedbacks for prototype 2 in this iteration, I addressed these issues of clarity but in terms of step-by-step instructions. It makes sense, but I think that as some playtesters reported in the issues, the dragging cubs stuff was a bit more intuitive. I knew this would be reported in advance, but I had to explore this venue about the input field. I feel somewhat happy with the decision, although it hasn't come out in a polished way yet! I believe there is potential in it, as most playtesters reported. I don't want to explode the scope either, so I kept it simple : you can have commands to create tasks, dispatch them to workers, have them rest when out of stamina, feed cubs, and train cubs. The rest is just statistics -- workers' work generate food, which allows cubs to eat, and sated cubs can be trained efficiently. Cubs are sold for coins. Coins are spent to buy cubs and workers, and upgrades. Workers can be assigned long or short tasks, and this influences the reward at the end of each batch processing and the final reward. It influences stamina consumption, and workers need stamina to work, so they rest. All these were mentioned in the tutorial or should be made clearly.
-
-===
-
-This is a management and training simulator with a virtual economy, that also tries to make playfulness out of programming concepts to get things done.
 
 # Iteration 1 Design Journal
 
