@@ -1,12 +1,4 @@
-Prototype 2: Momma Cub!
-
-This is a management and training simulator with a virtual economy, that also tries to make playfulness out of programming concepts to get things done.
-
-# Main points to redress from the previous playtest.
-
 # Prototype 2: Momma Cub!
-
-This is a management and training simulator with a virtual economy, that also tries to make playfulness out of programming concepts to get things done.
 
 # Main points to redress from the previous playtest.
 
