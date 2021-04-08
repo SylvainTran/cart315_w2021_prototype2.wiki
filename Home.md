@@ -165,3 +165,7 @@ Wrote my post-iteration stuff. I want to tackle the main game loop stuff concern
 _Wed, Apr 7th, 2021_
 
 I reported playtesters feedback and my own reflections. Starting the final iteration either tonight or tomorrow.
+
+_Thur, Apr 8th, 2021_
+
+I added buying workers functionality through the CLI.
