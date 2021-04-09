@@ -21,3 +21,7 @@ I've been wondering about how to make the game feel like a seamless world. One p
 Now I'm thinking about the _experience_ and _core feelings_ that I want the player to feel. I've spent most of the time working on functionality out of necessity, but I know I lost track of the user experience a lot. Looking back, I've played the game a few times and the need for a less tense, relaxing mode seems to emerge. I'll just finish up the game loop and get to that idea soon.
 
 Another thing to do is to make the workers' names and tasks clear to the player. If they don't see those, they couldn't possibly use the commands successfully. On that note, I'll have to make the commands well visible in-game.
+
+_Addressing the issue of The CLI weirdness_
+
+After placing a third person view controller for the "rest/relax mode", I realized that an idea to make the CLI sensible or more connected was that I could place a computer or machine in-game and have the character walk to it. That would bring up the CLI (now it makes sense). The player then makes commands from that point in the game.
