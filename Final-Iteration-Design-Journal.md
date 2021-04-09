@@ -14,3 +14,4 @@ The other mode would be the "adventure mode". They could just walk around in thi
 _Fri Apr 9th, 2021_
 
 After finishing up the game loop over the weekend, I want to consolidate all that I have so far, and make sure it's relatively bug free.
+I also ruminated about creating variations of this game later. The theme for Momma Cub is the rural side. Another variation could be an Adventurer's Guild, or some kind of military planet world.
