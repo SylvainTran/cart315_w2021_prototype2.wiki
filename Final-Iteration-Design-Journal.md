@@ -57,35 +57,35 @@ The player can walk in third person to a cub, pick it up, and drop it in two dif
 
 _Rewards_
 
-[Instant] Cub meat at the slaughterhouse earns coins based on the value (determined by the cub's stats)
-[Instant] Food can be sold for small amounts of gold just in case
-[Periodic] Workers working earns food periodically
-[Periodic] Workers gain experience after each work task, improving their stats a bit each time
+- [Instant] Cub meat at the slaughterhouse earns coins based on the value (determined by the cub's stats)
+- [Instant] Food can be sold for small amounts of gold just in case
+- [Periodic] Workers working earns food periodically
+- [Periodic] Workers gain experience after each work task, improving their stats a bit each time
 
 _Sinks_
 
-Workers need salaries (coins / day)
-Cubs need food (per hour tick)
+- Workers need salaries (coins / day)
+- Cubs need food (per hour tick)
 
 _Punishments_
 
-Workers without salary or enough salary (scales with experience?) may leave permanently
-Workers who burn out (not enough stamina rest) can leave permanently
-Cubs that don't eat permanently lose value points in the slaughterhouse crafting game
+- Workers without salary or enough salary (scales with experience?) may leave permanently
+- Workers who burn out (not enough stamina rest) can leave permanently
+- Cubs that don't eat permanently lose value points in the slaughterhouse crafting game
 
 _Progression variables_
 
-The worker gains experience at each end of food gathering task
-The worker gains experience at each end of cub leanness or fatness task
-The worker can increase in task processing speed with each experience gain (no level up : just experience points)
-Cubs get dynamically fatter or leaner depending on where they're placed : resting pen, leanness pen, fatness pen.
-Cubs get permanently less valuable if they experience hunger = 0
-Cubs get permanently killed when they are put in the slaughterhouse, with a final value that depends on their last statistics
+- The worker gains experience at each end of food gathering task
+- The worker gains experience at each end of cub leanness or fatness task
+- The worker can increase in task processing speed with each experience gain (no level up : just experience points)
+- Cubs get dynamically fatter or leaner depending on where they're placed : resting pen, leanness pen, fatness pen.
+- Cubs get permanently less valuable if they experience hunger = 0
+- Cubs get permanently killed when they are put in the slaughterhouse, with a final value that depends on their last statistics
 
 _Mini-games_
 
-Placing cubs at the right timing on the conveyor belt yields more points for the meat rating at the slaughterhouse
-Cubs move around fast so the player needs to be agile enough to pick them up
+- Placing cubs at the right timing on the conveyor belt yields more points for the meat rating at the slaughterhouse
+- Cubs move around fast so the player needs to be agile enough to pick them up
 
 The game loop then repeats itself. 
 
