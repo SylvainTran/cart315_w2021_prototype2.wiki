@@ -44,3 +44,49 @@ _Addressing Lack of Challenges/Rewards_
 Obstacles will be defined as follows: workers need a salary. If the player does not have enough coins to pay these salaries, then they may lose the workers that the invested time and experience in (workers gain experience after each task). That's an undesirable outcome so it's a proper punishment and motivation to maintain enough coins. It also provides motivation to expand coin budget so as to control more workers, to profit faster. The second challenge is to place cubs in the slaughterhouse at the right time (when the cub is "lean enough" / mature enough) to get a better meat produce, with the bonus of placing the cub at the right time on the conveyor belt for extra points. 
 
 I won't have time to do anything else.
+
+_Getting coins_
+
+You can decide to sell the food provided by workers (by specifying sell(food, qty) ) but that means less food for cubs. The player has to manage that so that cubs don't run out of food (they don't die if they do, but lose permanent value in the slaughterhouse process later on).
+
+The other means to get coins is to slaughter the cub and get a meat produce for it. This is essentially a crafting mechanism. The quality of the meat is dictated by food availability for the cub, leanness and fatness, and if they lost any permanent food points during their life.
+
+_Leanness and fatness_
+
+The player can walk in third person to a cub, pick it up, and drop it in two different pens: the leanness pen and the fatness pen. Dropping a cub in the leanness pen will increase the cub's leanness (they consume less food and move around more), dropping a cub in the fatness pen will increase the cub's fatness (they consume more food and move around less). Placing a cub in the leanness pen will require a worker to "train/ranch the cub" more, consuming their own stamina accordingly. Placing a cub in the fatness pen will require a worker to feed the cub more. The player can also manually drop food pieces to either pen, or move cubs around for exercise points.
+
+_Rewards_
+
+[Instant] Cub meat at the slaughterhouse earns coins based on the value (determined by the cub's stats)
+[Instant] Food can be sold for small amounts of gold just in case
+[Periodic] Workers working earns food periodically
+[Periodic] Workers gain experience after each work task, improving their stats a bit each time
+
+_Sinks_
+
+Workers need salaries (coins / day)
+Cubs need food (per hour tick)
+
+_Punishments_
+
+Workers without salary or enough salary (scales with experience?) may leave permanently
+Workers who burn out (not enough stamina rest) can leave permanently
+Cubs that don't eat permanently lose value points in the slaughterhouse crafting game
+
+_Progression variables_
+
+The worker gains experience at each end of food gathering task
+The worker gains experience at each end of cub leanness or fatness task
+The worker can increase in task processing speed with each experience gain (no level up : just experience points)
+Cubs get dynamically fatter or leaner depending on where they're placed : resting pen, leanness pen, fatness pen.
+Cubs get permanently less valuable if they experience hunger = 0
+Cubs get permanently killed when they are put in the slaughterhouse, with a final value that depends on their last statistics
+
+_Mini-games_
+
+Placing cubs at the right timing on the conveyor belt yields more points for the meat rating at the slaughterhouse
+Cubs move around fast so the player needs to be agile enough to pick them up
+
+The game loop then repeats itself. 
+
+END OF PROTOTYPE
