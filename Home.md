@@ -6,7 +6,7 @@
 
 This was a main point raised -- it wasn't certain how cubs were trained at the Training Center. It was also mentioned that there were many steps and it was complex to the live tester. Step-by-step instructions and clear indicators are a priority.
 
- - Actions taken for clear indicators: Added visual feedback on all major mechanisms such as dragging and dropping. Mouse selection highlights things you can drag. Mouse cursor also changes to a heart-shaped icon over cubs and a red X on non-interactible stuff. Added tutorial dialogue as well. 
+ - Actions taken for clear indicators: Added visual feedback on all major mechanisms such as dragging and dropping. Mouse selection highlights things you can drag. Mouse cursor also changes to a heart-shaped icon over cubs and a red X on non-interactible stuff. Added tutorial dialogue as well. Also added shader feedback on draggable over surfaces such as cub pen surfaces (for training and leanness/fatness, and the factory input trigger of the slaughterhouse).
 
 ### Training Process
 
