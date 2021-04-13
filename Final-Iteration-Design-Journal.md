@@ -90,3 +90,8 @@ _Mini-games_
 The game loop then repeats itself. 
 
 END OF PROTOTYPE
+
+_Tue, April 13th, 2021_
+
+I added the slaughterhouse features, fixed a lot of bugs with the dragging and collision physics, and overall it was a major update yesterday.
+Playing it back feels satisfying to me -- I think it really feels like a simulation if you only play the slaughterhouse features. My goal is to make it seem joined up with the other features like the workers. The design intent and question to ask was, does the player care about the cubs they raise? Since then, the question has changed to, to what extend do players care about the workers and their work on the farm? How do they wish to interact with the workers?
