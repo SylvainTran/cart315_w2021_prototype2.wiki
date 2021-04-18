@@ -1,4 +1,4 @@
-# Prototype 2: Momma Cub!
+# Prototype 2: Android Farmer Drama!
 
 # Main points to redress from the previous playtest.
 
