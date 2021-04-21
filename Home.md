@@ -1,4 +1,5 @@
 # Prototype 2: Android Farmer Drama!
+"final iteration" journal : https://github.com/SylvainTran/cart315_w2021_prototype2/wiki/Final-Iteration-Design-Journal
 
 # Main points to redress from the previous playtest.
 
