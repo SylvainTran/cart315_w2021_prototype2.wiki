@@ -22,9 +22,13 @@ It was also mentioned that feedbacks were not entirely distinguishable from drop
 
 It was mentioned that the art could be more consistent between the main menu and the game.
 
+- Actions taken: I removed the main menu.
+
 ### Lack of challenges, rewards
 
 There is no clear game loop for cub training right now. It just happens automatically. (It's not a clicker game though). Adding clear obstacles to make it challenging and rewards for doing an activity in-game is a needed set of features.
+
+- Actions taken: The simulation has a clearer loop now, but a lot of it is left for the player to discover. There are three main resources: Coins, Food and Workers. Coins are used to buy workers and cubs. Food is used to increase the value of cubs. Workers generate food, and cubs eat food. Cubs can be sold for coin through the slaughterhouse. 
 
 # Issues playtesters
 
